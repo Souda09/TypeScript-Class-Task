@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Even/odd number checking</title>
+    <style>
+        /* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+.container{
+    background: #ffffff;
+    padding: 30px;
+    width: 320px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.container input{
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+    margin-bottom: 15px;
+}
+
+.container input:focus{
+    border-color: #2575fc;
+}
+
+.container button{
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.container button:hover{
+    background: #6a11cb;
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <input type="number" id="mynum" placeholder="Enter any number">
+        <button id="btn">Checked your number</button>
+
+    </div>
+
+
+
+    <script src="./dist/index.js" type="module"></script>
+
+</body>
+</html>
